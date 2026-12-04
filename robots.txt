@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.le-potager-daillou.com/sitemap.xml
